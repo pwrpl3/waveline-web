@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://pwrpl3.github.io/v-player/sitemap.xml
+Sitemap: https://pwrpl3.github.io/waveline-web/sitemap.xml

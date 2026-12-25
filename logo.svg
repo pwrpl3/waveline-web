@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Waveline logo">
+  <rect width="108" height="108" rx="24" fill="#16161A"/>
+  <path
+    d="M30,50 L30,58 M38,44 L38,64 M46,36 L46,72 M54,42 L54,66 M62,32 L62,76 M70,45 L70,63 M78,50 L78,58"
+    fill="none"
+    stroke="#FA586A"
+    stroke-width="4.8"
+    stroke-linecap="round"/>
+</svg>
